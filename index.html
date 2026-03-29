@@ -1,0 +1,1526 @@
+<!-- Website ini dibuat berdasarkan data publik terbatas. Lengkapi kontak, alamat, link maps, dan review asli sebelum dipakai untuk outreach. -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service AC Nara Teknindotama | Service AC Ciangsana & Cibubur</title>
+  <meta name="description" content="Service AC Nara Teknindotama melayani service AC Ciangsana, Kab. Bogor dan Cibubur, Jakarta Timur untuk cuci AC, perawatan, pengecekan, dan perbaikan AC rumah maupun usaha.">
+  <meta property="og:title" content="Service AC Nara Teknindotama | Service AC Ciangsana & Cibubur">
+  <meta property="og:description" content="Jasa service AC untuk area Ciangsana dan Cibubur. Cocok untuk rumah, kantor, ruko, apartemen, dan tempat usaha.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{WEBSITE_URL}}">
+  <meta property="og:image" content="{{OG_IMAGE_URL}}">
+  <meta name="theme-color" content="#0a4fd6">
+  <style>
+    :root {
+      --bg: #f4f8ff;
+      --surface: #ffffff;
+      --surface-alt: #eef5ff;
+      --text: #12304f;
+      --muted: #5f7590;
+      --line: rgba(18, 48, 79, 0.1);
+      --primary: #0a4fd6;
+      --primary-dark: #07379a;
+      --primary-soft: #dce9ff;
+      --accent: #47b5ff;
+      --success: #15a15c;
+      --shadow: 0 18px 45px rgba(10, 42, 94, 0.08);
+      --shadow-soft: 0 10px 26px rgba(10, 42, 94, 0.07);
+      --radius: 22px;
+      --radius-sm: 16px;
+      --container: 1180px;
+      --header-height: 76px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(71, 181, 255, 0.16), transparent 28%),
+        linear-gradient(180deg, #ffffff 0%, var(--bg) 44%, #ffffff 100%);
+      line-height: 1.6;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(calc(100% - 32px), var(--container));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .section h2,
+    .hero-copy h1 {
+      margin: 16px 0 12px;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .section h2 {
+      font-size: clamp(1.9rem, 3vw, 3rem);
+    }
+
+    .section p,
+    .hero-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.88);
+      border-bottom: 1px solid rgba(18, 48, 79, 0.08);
+    }
+
+    .header-inner {
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, var(--primary-dark), var(--accent));
+      color: #fff;
+      box-shadow: var(--shadow-soft);
+      flex-shrink: 0;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 1rem;
+      line-height: 1.1;
+    }
+
+    .brand span {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .nav-toggle {
+      border: 0;
+      background: var(--surface);
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .nav-toggle svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .site-nav {
+      position: fixed;
+      top: calc(var(--header-height) + 10px);
+      left: 16px;
+      right: 16px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 18px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.98);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(18, 48, 79, 0.08);
+    }
+
+    .site-nav.is-open {
+      display: flex;
+    }
+
+    .site-nav a {
+      padding: 10px 12px;
+      border-radius: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus-visible {
+      background: var(--surface-alt);
+      color: var(--primary-dark);
+      outline: none;
+    }
+
+    .header-actions {
+      display: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .btn-primary {
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      box-shadow: 0 14px 30px rgba(10, 79, 214, 0.28);
+    }
+
+    .btn-secondary {
+      color: var(--primary-dark);
+      background: rgba(255, 255, 255, 0.88);
+      border-color: rgba(10, 79, 214, 0.14);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 34px 0 54px;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 999px;
+      filter: blur(4px);
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 240px;
+      height: 240px;
+      top: 70px;
+      right: -60px;
+      background: rgba(71, 181, 255, 0.16);
+    }
+
+    .hero::after {
+      width: 180px;
+      height: 180px;
+      bottom: 24px;
+      left: -40px;
+      background: rgba(10, 79, 214, 0.1);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 22px;
+      align-items: center;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(2.2rem, 5vw, 4.7rem);
+      max-width: 12ch;
+    }
+
+    .hero-copy p {
+      max-width: 600px;
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .trust-badges {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .badge {
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(18, 48, 79, 0.08);
+      box-shadow: var(--shadow-soft);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      text-align: center;
+    }
+
+    .hero-card {
+      position: relative;
+      z-index: 1;
+      padding: 22px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid rgba(18, 48, 79, 0.08);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(10, 79, 214, 0.09), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(71, 181, 255, 0.14), transparent 28%);
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-stat {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-stat:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: var(--surface-alt);
+      color: var(--primary);
+    }
+
+    .icon-box svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .hero-stat strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+
+    .hero-stat p {
+      font-size: 0.95rem;
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .service-card,
+    .value-card,
+    .problem-card,
+    .review-card,
+    .faq-item,
+    .contact-card,
+    .area-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid rgba(18, 48, 79, 0.08);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .service-card,
+    .value-card,
+    .problem-card,
+    .contact-card,
+    .area-card {
+      padding: 22px;
+    }
+
+    .service-card h3,
+    .value-card h3,
+    .problem-card h3,
+    .area-card h3,
+    .contact-card h3 {
+      margin: 16px 0 10px;
+      font-size: 1.1rem;
+    }
+
+    .service-card p,
+    .value-card p,
+    .problem-card p,
+    .area-card p,
+    .contact-card p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .service-card .icon-box,
+    .value-card .icon-box,
+    .problem-card .icon-box,
+    .area-card .icon-box,
+    .contact-card .icon-box {
+      width: 54px;
+      height: 54px;
+    }
+
+    .area-layout,
+    .cta-banner {
+      display: grid;
+      gap: 18px;
+    }
+
+    .highlight-panel {
+      padding: 24px;
+      border-radius: 28px;
+      background: linear-gradient(160deg, #0d4cc0, #082d74);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-panel h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .highlight-panel p {
+      margin: 0 0 18px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .check-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .check-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+    }
+
+    .check-item svg {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      margin-top: 4px;
+    }
+
+    .review-shell {
+      padding: 22px;
+      border-radius: 30px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(234, 243, 255, 0.95));
+      border: 1px solid rgba(18, 48, 79, 0.08);
+      box-shadow: var(--shadow);
+    }
+
+    .review-header {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .review-summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      color: var(--muted);
+    }
+
+    .summary-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid rgba(18, 48, 79, 0.08);
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .reviews-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .review-card {
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .review-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -26px -26px auto;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: rgba(71, 181, 255, 0.08);
+    }
+
+    .review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .reviewer-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-soft), #ffffff);
+      color: var(--primary-dark);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      border: 1px solid rgba(18, 48, 79, 0.08);
+    }
+
+    .reviewer strong,
+    .reviewer span {
+      display: block;
+    }
+
+    .reviewer strong {
+      font-size: 1rem;
+    }
+
+    .reviewer span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .stars {
+      display: flex;
+      gap: 4px;
+      color: #ffb11b;
+      flex-shrink: 0;
+    }
+
+    .stars svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .placeholder-note {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(10, 79, 214, 0.08);
+      color: var(--primary-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-top: 14px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px 22px;
+      border: 0;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .faq-question span:last-child {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--surface-alt);
+      color: var(--primary);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] .faq-question span:last-child {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      padding: 0 22px 20px;
+      color: var(--muted);
+    }
+
+    .cta-banner {
+      padding: 26px;
+      border-radius: 32px;
+      background:
+        linear-gradient(135deg, rgba(10, 79, 214, 0.95), rgba(71, 181, 255, 0.9)),
+        linear-gradient(180deg, #0b469f, #07245d);
+      color: #fff;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      top: -90px;
+      right: -80px;
+    }
+
+    .cta-banner > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-banner h2 {
+      color: #fff;
+      margin-top: 0;
+    }
+
+    .cta-banner p {
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .contact-card a {
+      color: var(--primary-dark);
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .footer {
+      padding: 36px 0 100px;
+      color: var(--muted);
+    }
+
+    .footer-shell {
+      padding: 28px;
+      border-radius: 28px;
+      background: #0c2243;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .footer strong,
+    .footer a {
+      color: #fff;
+    }
+
+    .footer p {
+      margin: 0;
+    }
+
+    .sticky-wa {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 40;
+      min-height: 58px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #18b757, #12a04d);
+      color: #fff;
+      box-shadow: 0 18px 30px rgba(18, 160, 77, 0.28);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+    }
+
+    .sticky-wa svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 92px 0;
+      }
+
+      .header-actions {
+        display: inline-flex;
+      }
+
+      .nav-toggle {
+        display: none;
+      }
+
+      .site-nav {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+        background: transparent;
+        width: auto;
+      }
+
+      .site-nav a {
+        padding: 8px 10px;
+      }
+
+      .hero {
+        padding: 46px 0 72px;
+      }
+
+      .hero-grid,
+      .area-layout,
+      .cta-banner,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card-grid.services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card-grid.values,
+      .card-grid.problems,
+      .reviews-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .trust-badges {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(360px, 0.8fr);
+        gap: 34px;
+      }
+
+      .card-grid.services {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .cta-banner {
+        grid-template-columns: 1.2fr auto;
+        align-items: center;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HVACBusiness",
+      "name": "Service AC Nara Teknindotama",
+      "areaServed": [
+        "Ciangsana, Kabupaten Bogor",
+        "Cibubur, Jakarta Timur"
+      ],
+      "description": "Jasa service AC, perawatan AC, dan perbaikan AC untuk area Ciangsana, Kabupaten Bogor dan Cibubur, Jakarta Timur.",
+      "telephone": "{{WHATSAPP_NUMBER}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{ALAMAT_LENGKAP}}",
+        "addressLocality": "Ciangsana",
+        "addressRegion": "Kabupaten Bogor",
+        "addressCountry": "ID"
+      },
+      "url": "{{WEBSITE_URL}}"
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Nara Teknindotama">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 3L4 7V11C4 16.08 7.41 20.81 12 22C16.59 20.81 20 16.08 20 11V7L12 3Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>
+          <strong>Nara Teknindotama</strong>
+          <span>Service AC Ciangsana & Cibubur</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Buka menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7H20M4 12H20M4 17H20" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="#layanan">Layanan</a>
+        <a href="#area">Area Layanan</a>
+        <a href="#kenapa-kami">Kenapa Kami</a>
+        <a href="#review">Review</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener">Chat WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Service AC Lokal</span>
+          <h1>Service AC Ciangsana & Cibubur yang Praktis dan Mudah Dihubungi</h1>
+          <p>Butuh AC kembali dingin, bersih, atau dicek karena bermasalah? Service AC Nara Teknindotama melayani kebutuhan service AC untuk area Ciangsana, Kab. Bogor dan Cibubur, Jakarta Timur dengan proses komunikasi yang ringkas dan nyaman.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .14 5.34.14 11.9C.14 14 0.69 16.04 1.75 17.83L0 24L6.34 22.33C8.07 23.28 10.02 23.79 12.05 23.79H12.06C18.62 23.79 24 18.45 24 11.9C24 8.72 22.76 5.73 20.52 3.48ZM12.06 21.78H12.05C10.24 21.78 8.46 21.29 6.9 20.35L6.54 20.14L2.78 21.13L3.78 17.46L3.54 17.08C2.54 15.48 2.01 13.63 2.01 11.9C2.01 6.45 6.49 2 12.06 2C14.73 2 17.23 3.03 19.12 4.91C21.01 6.79 22.05 9.28 22.05 11.9C22.05 17.35 17.56 21.78 12.06 21.78ZM17.55 14.37C17.25 14.21 15.76 13.48 15.49 13.38C15.23 13.28 15.03 13.21 14.83 13.5C14.64 13.79 14.08 14.47 13.91 14.67C13.74 14.87 13.57 14.89 13.27 14.73C12.97 14.57 12 14.26 10.85 13.24C9.96 12.45 9.36 11.49 9.19 11.19C9.03 10.9 9.17 10.74 9.31 10.59C9.45 10.45 9.61 10.23 9.76 10.06C9.91 9.88 9.95 9.76 10.05 9.56C10.15 9.37 10.1 9.19 10.03 9.03C9.95 8.87 9.36 7.38 9.11 6.8C8.87 6.23 8.63 6.3 8.44 6.29L7.92 6.28C7.73 6.28 7.43 6.35 7.17 6.64C6.91 6.93 6.17 7.6 6.17 8.97C6.17 10.34 7.2 11.66 7.34 11.85C7.47 12.04 9.23 14.88 11.93 16.04C14.63 17.2 14.63 16.81 15.21 16.76C15.8 16.71 17.1 16.05 17.35 15.34C17.6 14.63 17.6 14.53 17.55 14.37Z"/>
+              </svg>
+              Chat WhatsApp
+            </a>
+            <a class="btn btn-secondary" href="#layanan">Lihat Layanan</a>
+          </div>
+          <div class="trust-badges">
+            <div class="badge">Teknisi Berpengalaman</div>
+            <div class="badge">Respon Cepat</div>
+            <div class="badge">Layanan ke Rumah / Kantor</div>
+            <div class="badge">Area Ciangsana & Cibubur</div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal">
+          <div class="hero-card-inner">
+            <div class="hero-stat">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 12H20M12 4V20M7 7L17 17M17 7L7 17" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Untuk perawatan dan perbaikan AC</strong>
+                <p>Melayani kebutuhan cuci AC, pengecekan AC tidak dingin, isi freon, hingga bongkar pasang.</p>
+              </div>
+            </div>
+            <div class="hero-stat">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M3 11L12 4L21 11" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M5 10.5V20H19V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Siap datang ke lokasi Anda</strong>
+                <p>Cocok untuk rumah, apartemen, ruko, kantor, dan tempat usaha di area layanan lokal.</p>
+              </div>
+            </div>
+            <div class="hero-stat">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 21C16.97 21 21 16.97 21 12C21 7.03 16.97 3 12 3C7.03 3 3 7.03 3 12C3 16.97 7.03 21 12 21Z"/>
+                  <path d="M8.5 12.5L10.8 14.8L15.8 9.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Komunikasi ringkas dan jelas</strong>
+                <p>Tinggal chat kebutuhan Anda, lalu lanjutkan diskusi untuk pengecekan area, jadwal, dan detail layanan.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Layanan</span>
+          <h2>Layanan service AC untuk kebutuhan rumah dan usaha</h2>
+          <p>Kami menyiapkan tampilan layanan yang mudah dipahami calon pelanggan, dengan fokus pada kebutuhan yang paling sering dicari seperti service AC Ciangsana, jasa cuci AC Ciangsana, dan perbaikan AC Cibubur.</p>
+        </div>
+        <div class="card-grid services">
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 8H20M6 4H18V20H6V4Z" stroke-linejoin="round"/>
+                <path d="M9 12H15M9 16H13" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Cuci AC</h3>
+            <p>Perawatan rutin untuk membantu AC tetap bersih, aliran udara lebih nyaman, dan performa pendinginan tetap terjaga.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 12H20" stroke-linecap="round"/>
+                <path d="M7 8L4 12L7 16" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17 8L20 12L17 16" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 7V17M14 7V17" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Service AC Tidak Dingin</h3>
+            <p>Pengecekan untuk keluhan AC kurang dingin, hembusan lemah, atau suhu ruangan tidak cepat turun seperti biasanya.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3C9 7 7 9.45 7 13A5 5 0 0 0 17 13C17 9.45 15 7 12 3Z" stroke-linejoin="round"/>
+                <path d="M12 12V19" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Isi Freon</h3>
+            <p>Untuk kebutuhan pengecekan dan penanganan freon sesuai kondisi AC, termasuk saat performa pendinginan menurun.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 7H19V17H5V7Z" stroke-linejoin="round"/>
+                <path d="M3 12H5M19 12H21M12 17V21" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Bongkar Pasang AC</h3>
+            <p>Cocok saat pindahan, renovasi, atau penyesuaian posisi unit AC agar pemasangan kembali lebih rapi dan tepat.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3C9 7 7 9.45 7 13A5 5 0 0 0 17 13C17 9.45 15 7 12 3Z" stroke-linejoin="round"/>
+                <path d="M18 18L21 21" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Perbaikan AC Bocor</h3>
+            <p>Penanganan untuk AC yang menetes, bocor, atau mengganggu area sekitar supaya penggunaan AC kembali lebih nyaman.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 19V8L12 4L20 8V19" stroke-linejoin="round"/>
+                <path d="M8 12H16M8 16H16" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Maintenance AC Rumah & Kantor</h3>
+            <p>Perawatan berkala untuk rumah, ruko, kantor, apartemen, dan tempat usaha yang membutuhkan AC tetap prima.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="area">
+      <div class="container area-layout">
+        <div class="reveal">
+          <div class="section-heading">
+            <span class="eyebrow">Area Layanan</span>
+            <h2>Fokus layanan lokal untuk Ciangsana dan Cibubur</h2>
+            <p>Siap melayani kebutuhan service AC untuk rumah, ruko, kantor, apartemen, dan tempat usaha di area Ciangsana, Cibubur, dan sekitarnya.</p>
+          </div>
+          <div class="card-grid">
+            <article class="area-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 21S5 15.33 5 10A7 7 0 1 1 19 10C19 15.33 12 21 12 21Z" stroke-linejoin="round"/>
+                  <path d="M12 12.5A2.5 2.5 0 1 0 12 7.5A2.5 2.5 0 0 0 12 12.5Z"/>
+                </svg>
+              </div>
+              <h3>Ciangsana, Kab. Bogor</h3>
+              <p>Menjangkau kebutuhan service AC di area Ciangsana dengan komunikasi yang lebih dekat dan relevan untuk pelanggan lokal.</p>
+            </article>
+            <article class="area-card">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 21S5 15.33 5 10A7 7 0 1 1 19 10C19 15.33 12 21 12 21Z" stroke-linejoin="round"/>
+                  <path d="M12 12.5A2.5 2.5 0 1 0 12 7.5A2.5 2.5 0 0 0 12 12.5Z"/>
+                </svg>
+              </div>
+              <h3>Cibubur, Jakarta Timur</h3>
+              <p>Untuk pelanggan yang mencari service AC Cibubur, halaman ini dibuat agar calon pelanggan langsung tahu area layanan utama.</p>
+            </article>
+          </div>
+        </div>
+        <aside class="highlight-panel reveal">
+          <h3>Butuh teknisi service AC dekat Ciangsana atau Cibubur?</h3>
+          <p>Chat kebutuhan Anda melalui WhatsApp untuk memulai konsultasi singkat, pengecekan area, dan pembahasan layanan yang dibutuhkan.</p>
+          <div class="check-list">
+            <div class="check-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 13L9 17L19 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Cocok untuk pelanggan rumah tangga maupun usaha kecil</span>
+            </div>
+            <div class="check-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 13L9 17L19 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Copy lokal yang natural untuk pencarian service AC Ciangsana dan Cibubur</span>
+            </div>
+            <div class="check-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 13L9 17L19 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Siap dilengkapi alamat, maps, dan jam operasional saat data final tersedia</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="kenapa-kami">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Kenapa Kami</span>
+          <h2>Pilihan yang cocok untuk pelanggan yang ingin proses lebih mudah</h2>
+          <p>Tanpa klaim berlebihan, halaman ini menonjolkan hal-hal yang memang penting bagi calon pelanggan saat mencari jasa service AC lokal yang terlihat serius dan mudah dihubungi.</p>
+        </div>
+        <div class="card-grid values">
+          <article class="value-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 8V12L15 14" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 12A9 9 0 1 1 3 12A9 9 0 0 1 21 12Z"/>
+              </svg>
+            </div>
+            <h3>Respon cepat</h3>
+            <p>Calon pelanggan bisa langsung menghubungi via WhatsApp tanpa proses yang rumit.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 17L10 11L14 15L20 9" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20 14V9H15" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Pengerjaan rapi</h3>
+            <p>Copy dan desain menegaskan kesan profesional, teratur, dan meyakinkan.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21C12 21 5 15.4 5 10A7 7 0 0 1 19 10C19 15.4 12 21 12 21Z" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Bisa panggilan ke lokasi</h3>
+            <p>Cocok untuk kebutuhan service AC langsung ke rumah, kantor, atau tempat usaha.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 8A3 3 0 0 1 8 5H16A3 3 0 0 1 19 8V14A3 3 0 0 1 16 17H10L6 20V17.1A3 3 0 0 1 5 14V8Z" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Komunikasi mudah</h3>
+            <p>Pelanggan bisa mulai dari chat singkat lalu lanjut ke detail keluhan dan area layanan.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 12H21M12 3V21" stroke-linecap="round"/>
+                <path d="M6 6L18 18M18 6L6 18" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Cocok untuk rumah dan usaha</h3>
+            <p>Bahasa yang digunakan tetap relevan untuk pelanggan rumah tangga maupun pemilik tempat usaha kecil.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 6H20V18H4V6Z" stroke-linejoin="round"/>
+                <path d="M8 10H16M8 14H13" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Penanganan berbagai keluhan AC</h3>
+            <p>Dari AC tidak dingin, bocor, bau, berisik, hingga kebutuhan maintenance rutin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Masalah Umum AC</span>
+          <h2>Keluhan AC yang sering dialami pelanggan</h2>
+          <p>Bagian ini membantu calon pelanggan merasa “ini memang masalah saya”, sekaligus memberi konteks SEO lokal yang natural untuk service AC Ciangsana dan perbaikan AC Cibubur.</p>
+        </div>
+        <div class="card-grid problems">
+          <article class="problem-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 4V20M16 4V20M4 8H20M4 16H20" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>AC tidak dingin</h3>
+            <p>Suhu ruangan terasa lama turun atau hembusan angin sudah keluar tetapi tidak lagi nyaman seperti biasanya.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3C9 7 7 9.45 7 13A5 5 0 0 0 17 13C17 9.45 15 7 12 3Z" stroke-linejoin="round"/>
+                <path d="M12 18V21" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>AC bocor</h3>
+            <p>Air menetes dari unit indoor bisa mengganggu ruangan dan perlu segera dicek agar tidak makin merepotkan.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12H7M17 12H19M8.5 8.5L10 10M14 14L15.5 15.5M8.5 15.5L10 14M14 10L15.5 8.5" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="2.5"/>
+              </svg>
+            </div>
+            <h3>AC berisik</h3>
+            <p>Suara yang tidak biasa sering membuat penggunaan AC jadi tidak nyaman dan butuh pengecekan lebih lanjut.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 14C5.5 11 8.1 9 12 9C15.9 9 18.5 11 20 14" stroke-linecap="round"/>
+                <path d="M6 18C7.3 16 9.1 15 12 15C14.9 15 16.7 16 18 18" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>AC bau</h3>
+            <p>Bau tidak sedap saat AC dinyalakan bisa menjadi tanda unit perlu dibersihkan atau ditangani lebih lanjut.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3V14" stroke-linecap="round"/>
+                <path d="M8 8C8 10.21 9.79 12 12 12C14.21 12 16 10.21 16 8" stroke-linecap="round"/>
+                <path d="M7 21H17" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Freon habis</h3>
+            <p>Jika performa pendinginan menurun, pengecekan kondisi sistem dan kebutuhan freon bisa menjadi langkah berikutnya.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3V12" stroke-linecap="round"/>
+                <path d="M8.5 5.5A8 8 0 1 0 18 8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>AC mati total</h3>
+            <p>Saat AC tidak menyala sama sekali, pelanggan bisa langsung menghubungi untuk pengecekan awal dan diskusi kebutuhan service.</p>
+          </article>
+        </div>
+        <div style="margin-top: 26px;" class="reveal">
+          <a class="btn btn-primary" href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="review">
+      <div class="container">
+        <div class="review-shell reveal">
+          <div class="review-header">
+            <div>
+              <span class="eyebrow">Review</span>
+              <h2>Review Google yang tampil rapi dan meyakinkan</h2>
+              <p>Bagian ini disiapkan agar review bisa langsung diganti secara manual setelah data asli diverifikasi.</p>
+            </div>
+            <div class="review-summary">
+              <div class="summary-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+                  <path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/>
+                </svg>
+                Tampilan rating visual
+              </div>
+              <div class="summary-pill">Siap diganti review Google asli</div>
+            </div>
+          </div>
+          <div class="reviews-grid" id="reviews-container"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Pertanyaan yang sering ditanyakan calon pelanggan</h2>
+          <p>Jawaban dibuat aman dan informatif tanpa mengarang data harga, jam operasional, atau detail yang belum tersedia.</p>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>Apakah melayani panggilan ke rumah?</span>
+              <span>+</span>
+            </summary>
+            <div class="faq-answer">
+              Ya, halaman ini ditujukan untuk layanan service AC yang bisa dipanggil ke lokasi pelanggan, termasuk rumah, ruko, kantor, apartemen, dan tempat usaha di area layanan.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Apakah bisa untuk AC rumah dan kantor?</span>
+              <span>+</span>
+            </summary>
+            <div class="faq-answer">
+              Bisa. Copy website ini disusun agar relevan untuk kebutuhan AC rumah tangga maupun kebutuhan AC di kantor, ruko, dan usaha kecil.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Area mana saja yang dilayani?</span>
+              <span>+</span>
+            </summary>
+            <div class="faq-answer">
+              Area utama yang ditampilkan adalah Ciangsana, Kabupaten Bogor dan Cibubur, Jakarta Timur, termasuk area sekitar bila memungkinkan sesuai penjadwalan dan jangkauan layanan.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Apakah bisa cek AC yang tidak dingin?</span>
+              <span>+</span>
+            </summary>
+            <div class="faq-answer">
+              Bisa. Keluhan seperti AC tidak dingin termasuk salah satu kebutuhan service yang umum, sehingga pelanggan bisa langsung menjelaskan gejalanya lewat WhatsApp untuk pengecekan awal.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Bagaimana cara pesan layanan?</span>
+              <span>+</span>
+            </summary>
+            <div class="faq-answer">
+              Tinggal klik tombol WhatsApp di halaman ini, lalu kirim kebutuhan Anda. Detail seperti lokasi, keluhan AC, jadwal, dan informasi lain bisa dilanjutkan melalui chat.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="eyebrow" style="background: rgba(255,255,255,0.14); color: #fff;">Hubungi Sekarang</span>
+            <h2>Butuh Service AC di Ciangsana atau Cibubur?</h2>
+            <p>Hubungi Service AC Nara Teknindotama untuk pengecekan, perawatan, dan perbaikan AC Anda.</p>
+          </div>
+          <div>
+            <a class="btn btn-primary" style="background: #ffffff; color: var(--primary-dark); box-shadow: none;" href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Kontak</span>
+          <h2>Kontak yang mudah dilengkapi sebelum website dipakai live</h2>
+          <p>Seluruh placeholder dibuat jelas agar mudah diganti ketika nomor WhatsApp, alamat lengkap, jam operasional, dan link maps final sudah tersedia.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 8A3 3 0 0 1 8 5H16A3 3 0 0 1 19 8V14A3 3 0 0 1 16 17H10L6 20V17.1A3 3 0 0 1 5 14V8Z" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>WhatsApp</h3>
+            <p><a href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener">{{WHATSAPP_NUMBER}}</a></p>
+          </article>
+          <article class="contact-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21S5 15.33 5 10A7 7 0 1 1 19 10C19 15.33 12 21 12 21Z" stroke-linejoin="round"/>
+                <path d="M12 12.5A2.5 2.5 0 1 0 12 7.5A2.5 2.5 0 0 0 12 12.5Z"/>
+              </svg>
+            </div>
+            <h3>Alamat</h3>
+            <p>{{ALAMAT_LENGKAP}}</p>
+          </article>
+          <article class="contact-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 8V12L15 14" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 12A9 9 0 1 1 3 12A9 9 0 0 1 21 12Z"/>
+              </svg>
+            </div>
+            <h3>Jam Operasional</h3>
+            <p>{{JAM_OPERASIONAL}}</p>
+          </article>
+          <article class="contact-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 7H20V17H4V7Z" stroke-linejoin="round"/>
+                <path d="M4 9L12 14L20 9" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Google Maps</h3>
+            <p><a href="{{GOOGLE_MAPS_URL}}" target="_blank" rel="noopener">{{GOOGLE_MAPS_URL}}</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <div>
+            <strong>Service AC Nara Teknindotama</strong>
+            <p>Jasa service AC / perawatan / perbaikan AC untuk area Ciangsana, Kab. Bogor dan Cibubur, Jakarta Timur.</p>
+          </div>
+          <div>
+            <p><strong>Kontak:</strong> <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener">{{WHATSAPP_NUMBER}}</a></p>
+            <p><strong>Alamat:</strong> {{ALAMAT_LENGKAP}}</p>
+            <p><strong>Maps:</strong> <a href="{{GOOGLE_MAPS_URL}}" target="_blank" rel="noopener">Lihat Lokasi</a></p>
+          </div>
+          <div>
+            <p><strong>Area Layanan:</strong> Ciangsana, Kab. Bogor; Cibubur, Jakarta Timur; dan area sekitar.</p>
+            <p><strong>Jam Operasional:</strong> {{JAM_OPERASIONAL}}</p>
+          </div>
+          <div>
+            <p>&copy; <span id="year"></span> Service AC Nara Teknindotama. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="sticky-wa" href="https://wa.me/{{WHATSAPP_NUMBER}}?text=Saya%20ingin%20service%20AC" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .14 5.34.14 11.9C.14 14 0.69 16.04 1.75 17.83L0 24L6.34 22.33C8.07 23.28 10.02 23.79 12.05 23.79H12.06C18.62 23.79 24 18.45 24 11.9C24 8.72 22.76 5.73 20.52 3.48ZM12.06 21.78H12.05C10.24 21.78 8.46 21.29 6.9 20.35L6.54 20.14L2.78 21.13L3.78 17.46L3.54 17.08C2.54 15.48 2.01 13.63 2.01 11.9C2.01 6.45 6.49 2 12.06 2C14.73 2 17.23 3.03 19.12 4.91C21.01 6.79 22.05 9.28 22.05 11.9C22.05 17.35 17.56 21.78 12.06 21.78ZM17.55 14.37C17.25 14.21 15.76 13.48 15.49 13.38C15.23 13.28 15.03 13.21 14.83 13.5C14.64 13.79 14.08 14.47 13.91 14.67C13.74 14.87 13.57 14.89 13.27 14.73C12.97 14.57 12 14.26 10.85 13.24C9.96 12.45 9.36 11.49 9.19 11.19C9.03 10.9 9.17 10.74 9.31 10.59C9.45 10.45 9.61 10.23 9.76 10.06C9.91 9.88 9.95 9.76 10.05 9.56C10.15 9.37 10.1 9.19 10.03 9.03C9.95 8.87 9.36 7.38 9.11 6.8C8.87 6.23 8.63 6.3 8.44 6.29L7.92 6.28C7.73 6.28 7.43 6.35 7.17 6.64C6.91 6.93 6.17 7.6 6.17 8.97C6.17 10.34 7.2 11.66 7.34 11.85C7.47 12.04 9.23 14.88 11.93 16.04C14.63 17.2 14.63 16.81 15.21 16.76C15.8 16.71 17.1 16.05 17.35 15.34C17.6 14.63 17.6 14.53 17.55 14.37Z"/>
+    </svg>
+    Chat WhatsApp
+  </a>
+
+  <script>
+    const navToggle = document.querySelector(".nav-toggle");
+    const siteNav = document.querySelector(".site-nav");
+    const navLinks = document.querySelectorAll(".site-nav a");
+    const yearEl = document.getElementById("year");
+    const reviewsContainer = document.getElementById("reviews-container");
+    const revealElements = document.querySelectorAll(".reveal");
+
+    // Ganti data placeholder ini dengan review Google asli setelah diverifikasi manual.
+    const googleReviews = [
+      {
+        name: "Pelanggan Google",
+        rating: 5,
+        text: "Pelayanan responsif dan teknisinya komunikatif. Placeholder review - ganti dengan review asli dari Google.",
+        isPlaceholder: true
+      },
+      {
+        name: "Pelanggan Google",
+        rating: 5,
+        text: "Pengerjaan rapi dan AC kembali dingin. Placeholder review - ganti dengan review asli dari Google.",
+        isPlaceholder: true
+      },
+      {
+        name: "Pelanggan Google",
+        rating: 5,
+        text: "Cocok untuk service AC area Ciangsana dan Cibubur. Placeholder review - ganti dengan review asli dari Google.",
+        isPlaceholder: true
+      }
+    ];
+
+    if (navToggle && siteNav) {
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
+    function createStars(rating) {
+      return Array.from({ length: 5 }, (_, index) => {
+        const filled = index < rating;
+        return `
+          <svg viewBox="0 0 24 24" fill="${filled ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"></path>
+          </svg>
+        `;
+      }).join("");
+    }
+
+    function renderReviews() {
+      if (!reviewsContainer) return;
+
+      reviewsContainer.innerHTML = googleReviews.map((review) => {
+        const initial = review.name.trim().charAt(0).toUpperCase() || "G";
+        return `
+          <article class="review-card">
+            <div class="review-meta">
+              <div class="reviewer">
+                <div class="reviewer-badge">${initial}</div>
+                <div>
+                  <strong>${review.name}</strong>
+                  <span>Review Google</span>
+                </div>
+              </div>
+              <div class="stars" aria-label="Rating ${review.rating} dari 5">
+                ${createStars(review.rating)}
+              </div>
+            </div>
+            <p>${review.text}</p>
+            ${review.isPlaceholder ? '<span class="placeholder-note">Placeholder demo</span>' : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    renderReviews();
+
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    revealElements.forEach((element) => observer.observe(element));
+  </script>
+</body>
+</html>
